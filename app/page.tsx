@@ -7,7 +7,7 @@ export default function Home() {
           Routine Builder
         </div>
         <div>
-          <a href="/privacy-policy" style={{ color: '#3182ce', textDecoration: 'none', fontSize: '1rem' }}>Privacy Policy</a>
+          <a href="/privacy" style={{ color: '#3182ce', textDecoration: 'none', fontSize: '1rem' }}>Privacy Policy</a>
         </div>
       </nav>
       <section style={{ textAlign: 'center', marginTop: '6rem' }}>
