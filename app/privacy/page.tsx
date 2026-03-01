@@ -32,7 +32,7 @@ export default function PrivacyPolicy() {
 				</p>
 				<h2 style={{ fontSize: '1.25rem', color: '#2d3748', marginTop: '1.5rem' }}>Contact Us</h2>
 				<p style={{ color: '#4a5568' }}>
-					If you have any questions about this Privacy Policy, please contact us at support@routinebuilder.com.
+					If you have any questions about this Privacy Policy, please contact us at fitnessroutinegenerator@gmail.com
 				</p>
 				<p style={{ color: '#a0aec0', fontSize: '0.9rem', marginTop: '2rem' }}>
 					Last updated: March 2, 2026
